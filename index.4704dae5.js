@@ -1,0 +1,2 @@
+var e=document.querySelectorAll("tbody tr"),t=document.querySelector("thead tr"),r=t.querySelectorAll("th"),o=r[1].cloneNode(!0),l=document.querySelector("tfoot tr"),c=l.querySelectorAll("th"),n=c[1].cloneNode(!0);t.insertBefore(o,r[r.length-1]),l.insertBefore(n,c[c.length-1]),e.forEach(function(e){var t=e.querySelectorAll("td"),r=t[1].cloneNode(!0),o=t[t.length-1];e.insertBefore(r,o)});
+//# sourceMappingURL=index.4704dae5.js.map
